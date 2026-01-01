@@ -1,0 +1,14 @@
+node_modules/
+credentials.json
+token.json
+*.log
+bot-token.txt
+temp/
+.env
+.railway/
+test-upload.txt
+restart-bot.js
+restart-bot.sh
+ИНСТРУКЦИЯ.md
+logs/
+railway-variables.txt

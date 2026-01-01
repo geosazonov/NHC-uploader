@@ -1,0 +1,31 @@
+{
+  "name": "google-drive-uploader",
+  "version": "1.0.0",
+  "description": "Простой скрипт для загрузки файлов на Google Drive",
+  "main": "upload.js",
+  "scripts": {
+    "upload": "node upload.js",
+    "start": "node bot.js",
+    "bot": "node bot.js",
+    "bot:start": "pm2 start ecosystem.config.js",
+    "bot:stop": "pm2 stop nhc-bot",
+    "bot:restart": "pm2 restart nhc-bot",
+    "bot:delete": "pm2 delete nhc-bot",
+    "bot:logs": "pm2 logs nhc-bot",
+    "bot:status": "pm2 status",
+    "bot:setup": "pm2 delete nhc-bot 2>/dev/null || true && pm2 start ecosystem.config.js && pm2 save",
+    "restart": "node restart-bot.js",
+    "prepare-deploy": "node prepare-deploy.js"
+  },
+  "keywords": [
+    "google-drive",
+    "upload",
+    "file-upload"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "googleapis": "^126.0.0",
+    "telegraf": "^4.16.3"
+  }
+}
