@@ -217,7 +217,7 @@ bot.help((ctx) => {
 // Запуск бота
 bot.launch().then(() => {
   console.log('🤖 Бот запущен!');
-  console.log(`📱 Бот: @nhcAI_bot`);
+  console.log(`📱 Бот: @nhc_uploader_bot`);
 }).catch((error) => {
   console.error('❌ Ошибка при запуске бота:', error);
   process.exit(1);

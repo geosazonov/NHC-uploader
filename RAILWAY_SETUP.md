@@ -19,7 +19,7 @@ https://railway.app/
 
 #### Переменная 1: BOT_TOKEN
 ```
-8349493659:AAEv_J2Gds_HXy9zfUiGmUFFJfswQ8WR6FE
+7978140988:AAF5xU2EwvYSQkAyY_UWz2CF_USotU9UjaU
 ```
 
 #### Переменная 2: GOOGLE_CREDENTIALS
@@ -41,7 +41,7 @@ https://railway.app/
 Railway автоматически задеплоит проект после добавления переменных.
 
 ### 5. Проверка
-Отправьте `/start` боту @nhcAI_bot в Telegram - он должен ответить!
+Отправьте `/start` боту @nhc_uploader_bot в Telegram - он должен ответить!
 
 ## ✅ Готово!
 Бот будет работать 24/7 на облачном сервере Railway.
